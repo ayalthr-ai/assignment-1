@@ -1,0 +1,257 @@
+
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F1F7F6;
+    color: #587472;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    width: 92%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+
+/* مقدمة الصفحة */
+.page-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    color: #0F766E;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.page-header h1 {
+    color: #0F766E;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #587472;
+    font-size: 18px;
+}
+
+/* صندوق برنامج اليوم */
+.schedule-box {
+    height: 300px;
+    background-color: #FFFFFF;
+    border: 1px solid #CFE3DF;
+    border-radius: 14px;
+    overflow-y: auto;
+    margin-bottom: 35px;
+}
+
+/* عنوان البرنامج */
+.schedule-title {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: #DDF3EE;
+    color: #0F766E;
+    padding: 15px 20px;
+    border-bottom: 1px solid #CFE3DF;
+}
+
+/* قائمة الجلسات */
+.sessions {
+    padding: 10px 20px;
+}
+
+.session {
+    padding: 15px 10px;
+    border-bottom: 1px solid #CFE3DF;
+}
+
+.session h3 {
+    color: #0F766E;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.session p {
+    color: #587472;
+    font-size: 15px;
+}
+
+/* قسم الشركاء */
+.partners-section {
+    margin-bottom: 35px;
+}
+
+.partners-section h2 {
+    color: #0F766E;
+    margin-bottom: 15px;
+}
+
+/* منطقة التمرير الأفقي */
+.partners-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background-color: #FFFFFF;
+    border: 1px solid #CFE3DF;
+    border-radius: 14px;
+    padding: 15px;
+}
+
+/* صف الشركاء */
+.partners-row {
+    width: 1218px;
+    display: flex;
+    gap: 15px;
+}
+
+/* كل شريك */
+.partner {
+    min-width: 150px;
+    height: 90px;
+    background-color: #DDF3EE;
+    color: #0F766E;
+    border: 1px solid #CFE3DF;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.help-section {
+    position: relative;
+    background-color: #FFFFFF;
+    border: 1px solid #CFE3DF;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 35px;
+}
+.help-section h2 {
+    color: #0F766E;
+    margin-bottom: 15px;
+}
+
+.help-section p {
+    color: #587472;
+    margin-bottom: 10px;
+}
+
+.help-link {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+
+    background-color: #0F766E;
+    color: #FFFFFF;
+    text-decoration: none;
+
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* تأثير عند المرور على الرابط */
+.help-link:hover {
+    background-color: #115E59;
+}
+
+/* الشاشات المتوسطة */
+@media (max-width: 800px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .partners-row {
+        width: 1218px;
+    }
+}
+
+/* شاشات الموبايل */
+@media (max-width: 390px) {
+
+    .container {
+        width: 92%;
+        padding-top: 25px;
+        padding-bottom: 120px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .schedule-box {
+        height: 300px;
+    }
+
+    .schedule-title {
+        font-size: 19px;
+    }
+
+    .session h3 {
+        font-size: 16px;
+    }
+
+    .session p {
+        font-size: 14px;
+    }
+
+    .partners-scroll {
+        padding: 10px;
+    }
+
+    .help-section {
+        padding: 18px;
+    }
+
+  
+}
+
+/* شاشات صغيرة جداً */
+@media (max-width: 320px) {
+
+    .page-header h1 {
+        font-size: 22px;
+    }
+
+    .partner {
+        min-width: 140px;
+    }
+
+    
+}
